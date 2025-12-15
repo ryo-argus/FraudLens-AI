@@ -1,0 +1,5 @@
+{
+  "name": "FraudLens AI",
+  "description": "An intelligent AOE/COE report analyzer that detects potential insurance fraud using Gemini 2.5 Flash.",
+  "requestFramePermissions": []
+}
